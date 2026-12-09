@@ -1,0 +1,3 @@
+comparison,mean_fold_change,true_fold_change,t_statistic,p_value
+Treatment A vs Control,0.498,0.45,-6.535,0.007413915401803409
+Treatment B vs Control,1.681,1.8,8.363,0.004247245876743278
